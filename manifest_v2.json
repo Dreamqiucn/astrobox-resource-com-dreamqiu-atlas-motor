@@ -1,0 +1,126 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.motor",
+    "restype": "other",
+    "name": "死亡摩托",
+    "description": "《死亡摩托》是一款3D竞速格斗游戏，把经典公路暴力竞速装进手环里，横屏抬腕随时飙一局！\n5 大经典赛道 + 5 档难度\n内置草原、城市、山脉、海岸、半岛 5 条赛道，含弯道坡度、分岔选路、双向来车与行人，每局 8 名车手同场竞技。\n近身格斗 + 空手夺械 + 击倒回血\n支持踢击、拳击、棍击、链击 4 种招式；绿键亮起提示最佳出招时机，空手拳击可夺取对手武器，击倒对手或警察即时回血。\n刺激骑警追捕\n赛中随机触发持棍骑警贴身追击，可全速甩脱或正面击倒；低速被贴近过久将遭逮捕。\n7 款机车 + 车手成长与外观定制\n初始赠均衡型，可赢奖金购入多款性能机车与维修保养；车手等级无上限，升级解锁道具券、金黑/紫夜涂装、复古仪表盘及 10 级专属街道版赛车。\n横屏顺手操作 + 自动存档\n顺时针横握即玩，自动加速、游玩期间屏幕常亮；进度自动本地保存。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-narrow-1.png",
+      "media/06-narrow-2.png",
+      "media/07-narrow-3.png",
+      "media/08-narrow-4.png",
+      "media/09-disclaimer.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.motor",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "新增三档转向灵敏度；新增赛道各难度最佳名次与最快记录；结算页新增最高速度统计；优化分岔和转向手感。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.motor"
+      }
+    }
+  }
+}
